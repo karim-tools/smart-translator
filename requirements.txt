@@ -1,0 +1,10 @@
+# المكتبات الأساسية المطلوبة لتشغيل المترجم والمايك (عربي + إنجليزي)
+deep-translator>=1.11.4
+SpeechRecognition>=3.10.0
+
+# مكتبات اختيارية (أزل علامة # لتثبيتها إن أردت)
+# pyaudio
+# pillow
+# opencv-python
+# gTTS
+# pytesseract
